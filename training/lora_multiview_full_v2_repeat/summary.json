@@ -1,0 +1,13 @@
+{
+  "best_epoch_by_inner_holdout_nll": null,
+  "best_holdout_nll": null,
+  "selected_epoch": 1,
+  "checkpoint_selection": "Fixed final epoch from prior Train-only internal selection",
+  "base_holdout_nll": null,
+  "training_seconds": 250.5993279999966,
+  "cuda_peak_allocated_bytes": 7855718912,
+  "optimizer_updates": 155,
+  "base_parameters_frozen": true,
+  "only_lora_AB_trained": true,
+  "note": "NLL improvement is not execution accuracy; requires controlled generation and official evaluation."
+}

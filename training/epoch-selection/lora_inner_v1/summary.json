@@ -1,0 +1,11 @@
+{
+  "best_epoch_by_inner_holdout_nll": 3,
+  "best_holdout_nll": 0.26094682399967783,
+  "base_holdout_nll": 2.039112244585627,
+  "training_seconds": 259.39845649999916,
+  "cuda_peak_allocated_bytes": 6862544384,
+  "optimizer_updates": 144,
+  "base_parameters_frozen": true,
+  "only_lora_AB_trained": true,
+  "note": "NLL improvement is not execution accuracy; requires controlled generation and official evaluation."
+}

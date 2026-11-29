@@ -1,0 +1,27 @@
+[
+  {
+    "epoch": 0,
+    "holdout_target_token_nll": null
+  },
+  {
+    "epoch": 1,
+    "mean_train_batch_loss": 0.5623432687794169,
+    "holdout_target_token_nll": null,
+    "epoch_seconds": 109.76344249999966,
+    "adapter_sha256": "623c0a1424ead8b52ff904866585b9a9c73257daf7a05011182c985d69e0d902"
+  },
+  {
+    "epoch": 2,
+    "mean_train_batch_loss": 0.20007349674900374,
+    "holdout_target_token_nll": null,
+    "epoch_seconds": 89.31828669999959,
+    "adapter_sha256": "faa01b6785facf21ebddbe3e0942712c8ae959ac174b1c3b61f435d67687ac04"
+  },
+  {
+    "epoch": 3,
+    "mean_train_batch_loss": 0.13048012430081143,
+    "holdout_target_token_nll": null,
+    "epoch_seconds": 88.68543379999755,
+    "adapter_sha256": "c62314ee25e052899059e51ecd1095a00c77668a3d39c4149928d6cf7d7ea962"
+  }
+]

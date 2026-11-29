@@ -1,0 +1,185 @@
+{
+  "metric": "Tasks passing all three instances; internal Train uses 96 schema-held-out tasks.",
+  "experiments": {
+    "baseline": {
+      "split": "validation",
+      "correct": 47,
+      "n": 120,
+      "accuracy_percent": 39.166666666666664,
+      "score_sha256": "96ad5417e962d46a3f33c2de1a71cb8bb79a78ec2849e55d25b2416a67e8cc08",
+      "run_config_sha256": "c14da49f53b68892d7c5aad611546df1d5ddf30412cad9a02f623ef420dd53e8",
+      "platform": "Windows-11-10.0.26200-SP0"
+    },
+    "test_direct_baseline": {
+      "split": "test",
+      "correct": 88,
+      "n": 240,
+      "accuracy_percent": 36.666666666666664,
+      "score_sha256": "7cea6f2cec81a21cad3221ecbbd56950ae8380d1f288d84295af4ebad4f9a164",
+      "run_config_sha256": "130e19ab4a5edd3177033ec306a3b4dc47d8e95b94313a4a7f5afe17dfabd40a",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "train_cpu_review_control_v25": {
+      "split": "train",
+      "correct": 395,
+      "n": 480,
+      "accuracy_percent": 82.29166666666667,
+      "score_sha256": "42bf16de8c16dfcf7cfe0dfe2a78523abe581028b2e68c6e1ecef55964165471",
+      "run_config_sha256": "40010d615e4c2cd5abfc21225e50b7be0525f2b83c10506a13f78a53e9825ba8",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "validation_cpu_review_control_v25": {
+      "split": "validation",
+      "correct": 99,
+      "n": 120,
+      "accuracy_percent": 82.5,
+      "score_sha256": "3f6082b3178e92a6f5b40f6cec5470855f5395f6df659f8ebde50b5387f53e71",
+      "run_config_sha256": "788f8e86d633d52953ec5ef370db77c3600990e33af900db2b0b56671d85b187",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "test_cpu_review_control_v25": {
+      "split": "test",
+      "correct": 185,
+      "n": 240,
+      "accuracy_percent": 77.08333333333333,
+      "score_sha256": "5fd0f71e9c5be6dc06910b186d1c73c912d05a6e04b483a6ab59b1d75f66c602",
+      "run_config_sha256": "c0a15ce44d72ff00cf5bcfc7b16b2277e3e0517a5e4430a322dee13e552bf666",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "train_cpu_projection_v25": {
+      "split": "train",
+      "correct": 402,
+      "n": 480,
+      "accuracy_percent": 83.75,
+      "score_sha256": "779eb01f2c372b09b547d1de844669aabca21897e8607aa8eb9cb4a56b3778b8",
+      "run_config_sha256": "97061f1d106c22b8ccc838ca6a7d37e7bcb21c607d93ce0f0a6060e3f30a4270",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "validation_cpu_projection_v25": {
+      "split": "validation",
+      "correct": 99,
+      "n": 120,
+      "accuracy_percent": 82.5,
+      "score_sha256": "b7802f6e74426419f39fe9bc66a17e79a14d28dc056fded4a21d5119a43a37f9",
+      "run_config_sha256": "720466e0bcd13266d9c89e83fde418eb4e64549c60560f246724fd55fca619cf",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "test_cpu_projection_v25": {
+      "split": "test",
+      "correct": 187,
+      "n": 240,
+      "accuracy_percent": 77.91666666666667,
+      "score_sha256": "0b0b563b2b519488245d544a1eec43cc62585d9230138a2f0810d8e0a31811d9",
+      "run_config_sha256": "1da1acd1cd8ec29b90269c2ea91b7613f8cf906c2bbe35c97bcd4330fd2b3790",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "train_cpu_multiplicity_v25": {
+      "split": "train",
+      "correct": 397,
+      "n": 480,
+      "accuracy_percent": 82.70833333333333,
+      "score_sha256": "43c27c49a40423f652ce6153236faa077bb52be3ad7e8ea78f7edee2f686da11",
+      "run_config_sha256": "8e70183f05a05ef44a7bc8aa68ec4c8eae5c550f525091849109da6a5eb9866f",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "validation_cpu_multiplicity_v25": {
+      "split": "validation",
+      "correct": 100,
+      "n": 120,
+      "accuracy_percent": 83.33333333333333,
+      "score_sha256": "6c2ec51cb55529f975fc375db2c85051f118c9f024686a7abb08c32eb676603b",
+      "run_config_sha256": "b6181fc714d2a52e404cfe5b2cae67b02788a5ebf29e0607b5c57d23008b08c0",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "test_cpu_multiplicity_v25": {
+      "split": "test",
+      "correct": 186,
+      "n": 240,
+      "accuracy_percent": 77.5,
+      "score_sha256": "52c139e0fb48e0516a19a591239819a2b0c252b525c10f3ff338afb3c976c445",
+      "run_config_sha256": "42c16a9b17124fe33c3da38b00181a952a0ce04d2fdf310baad7ebe6b668b435",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "train_cpu_combined_v25": {
+      "split": "train",
+      "correct": 404,
+      "n": 480,
+      "accuracy_percent": 84.16666666666667,
+      "score_sha256": "b36b28ab56215c88c5791785d3f10688683f6560f154d0d673a4675b773ee63f",
+      "run_config_sha256": "23dc24b0286eb9c613f3d9cf65eee223caacc74d79d0f1e83f31d7b3ce61ca8e",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "validation_cpu_combined_v25": {
+      "split": "validation",
+      "correct": 100,
+      "n": 120,
+      "accuracy_percent": 83.33333333333333,
+      "score_sha256": "4443e22ea3c3bcc64b769056e81c6b090b8d721467e03c74dfa180a88c1ee596",
+      "run_config_sha256": "dd8f0f8a6262d06c55bc9ce598e915e7f4d8e17126b32a09f9020f4ab8abcd92",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "test_cpu_combined_v25": {
+      "split": "test",
+      "correct": 188,
+      "n": 240,
+      "accuracy_percent": 78.33333333333333,
+      "score_sha256": "b7475550f3f02a45e9508841edf6ace21ba66392e1bc4c521d2ab6d27ccb94a0",
+      "run_config_sha256": "9b9633a016ac588b06261d21dc62658ba5d16ea858c43c4dffcc7b1229d17f3f",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "inner_v26_equal_matched": {
+      "split": "train_internal_holdout",
+      "correct": 87,
+      "n": 96,
+      "accuracy_percent": 90.625,
+      "score_sha256": "9d0dcd71b303dc67e882cebc774d7842f0d92cbed2cf81c0306a1631e4966563",
+      "run_config_sha256": "80b41b8791f8543f8837ec2b662d64856241147527ca99b6b36cc97fad375047",
+      "platform": "Train internal GPU diagnostic"
+    },
+    "inner_count_relation_v33_equal": {
+      "split": "train_internal_holdout",
+      "correct": 89,
+      "n": 96,
+      "accuracy_percent": 92.70833333333333,
+      "score_sha256": "4a1044e23060ad67605c5ceea2319f80c9150c07bf94170e842e833fd1b6c763",
+      "run_config_sha256": "8f14293a413fa724bd4851835af46a3ae5c110df60c407c05ac6fdaaa28a462d",
+      "platform": "Train internal GPU diagnostic"
+    },
+    "validation_hybrid_equal_combined_sets_v26_cpu": {
+      "split": "validation",
+      "correct": 105,
+      "n": 120,
+      "accuracy_percent": 87.5,
+      "score_sha256": "97c1622e8760ede21013357f43b6ce01a259ea8cf80bd2592857116b50ccd723",
+      "run_config_sha256": "dce10735013f8d14edd5fb1be6bcbe9284187d1335bbd1721e2ebd8dd5bc8860",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "test_hybrid_equal_combined_sets_v26_cpu": {
+      "split": "test",
+      "correct": 196,
+      "n": 240,
+      "accuracy_percent": 81.66666666666667,
+      "score_sha256": "23818fbe625bf1a30cd46b92e611dec7088d543e03a0abb8212f9a5f646ff9d1",
+      "run_config_sha256": "8e92fada6746718257b76c6c12356077aa2ba2f5f56af7ab6fa74e73ee06b5a4",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "validation_hybrid_equal_count_relation_v33_cpu": {
+      "split": "validation",
+      "correct": 105,
+      "n": 120,
+      "accuracy_percent": 87.5,
+      "score_sha256": "170c66374bdaffb79045ee9ad685573e0c3520f0b6b78f58b74caec25b70ab28",
+      "run_config_sha256": "6ab7e3c43278c38e9c52bdc8e9be41a6f3fa30961c44f70782e5feaeddffa87e",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    },
+    "test_hybrid_equal_count_relation_v33_cpu": {
+      "split": "test",
+      "correct": 197,
+      "n": 240,
+      "accuracy_percent": 82.08333333333333,
+      "score_sha256": "1341d435cc50db8a7e53fff46efcbfe68d696211b9959e9b36f072b671f3b7c5",
+      "run_config_sha256": "66cba3f48ba5c2fba30cec32288d12e6d33a111e359e43652fd7142f040acef6",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+    }
+  }
+}

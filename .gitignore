@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+.env
+.env.*
+reproduced/
+models/
+*.safetensors
+.DS_Store
+Thumbs.db

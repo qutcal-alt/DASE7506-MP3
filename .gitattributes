@@ -1,2 +1,4 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Preserve the published byte hashes in every checkout.
+* -text
+*.zip binary
+*.pdf binary

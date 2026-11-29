@@ -1,0 +1,13 @@
+[
+  {
+    "epoch": 0,
+    "holdout_target_token_nll": null
+  },
+  {
+    "epoch": 1,
+    "mean_train_batch_loss": 0.33940274517844776,
+    "holdout_target_token_nll": null,
+    "epoch_seconds": 250.57918269999936,
+    "adapter_sha256": "3302d7aa7bd77c77b2246aab567a5cd5f030115a128661b47cfd9abf88c380e5"
+  }
+]

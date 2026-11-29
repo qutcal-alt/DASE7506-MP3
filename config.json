@@ -1,0 +1,22 @@
+{
+  "use_hints": true,
+  "verify_candidates": true,
+  "rank_by_consensus": false,
+  "enable_repairs": true,
+  "enable_schema_repairs": true,
+  "enable_relational_repairs": true,
+  "use_local_model": true,
+  "model_on_public_match": false,
+  "max_model_generations": 2,
+  "model_retrieval_retry": true,
+  "review_foreign_keys": true,
+  "refine_schema_bindings": true,
+  "schema_value_grounding": true,
+  "align_public_outputs": true,
+  "model_on_empty_match": true,
+  "guard_model_review": true,
+  "bind_public_projection": true,
+  "review_join_multiplicity": true,
+  "repair_set_intent": true,
+  "review_count_relation": true
+}

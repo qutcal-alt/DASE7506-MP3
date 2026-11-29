@@ -1,0 +1,20 @@
+{
+  "run": "Fresh prediction using the GitHub project root and an adapter extracted from dist/adapter.zip, followed by independent official scoring",
+  "platform": "Linux CPU, four allowed cores, one model worker",
+  "split": "test",
+  "n": 240,
+  "correct": 197,
+  "accuracy_percent": 82.08333333333333,
+  "original_correct": 197,
+  "unchanged_final_sql": 240,
+  "identical_full_traces": 240,
+  "identical_case_pass_flags": 720,
+  "grading_instances": 720,
+  "max_paid_calls": 8,
+  "generated_completions": 101,
+  "submitted_score_sha256": "1341d435cc50db8a7e53fff46efcbfe68d696211b9959e9b36f072b671f3b7c5",
+  "fresh_score_sha256": "c41382f19810c406085eb83a59e4ad3934de7f8adb647a23979fb7be6f240ec5",
+  "fresh_predictions_sha256": "897ff5d6a6f0c43e087ea762df0e4153d0ab648f2c51c1122b593065dcedcba4",
+  "source_zip_sha256": "67e221e13c9c52f938534fb43d687171c4f294fe646e5f8baebeae3c51506caa",
+  "adapter_zip_sha256": "e67a41a4de7869f0e2f5503114b3e60916e5ca2c20a395021f640d93d1d77b21"
+}

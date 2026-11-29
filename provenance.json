@@ -1,0 +1,71 @@
+{
+  "source": "experiments/methods/controller_v33_frozen",
+  "checkpoint_sha256": "fa8cf196487ae783b7bb7e9d9b69652c81e3c50136231b85cbc1e4be9ce3000e",
+  "adapter_config_sha256": "97ba4f0be2eb0f44b4ca794f5f46a2b33cc6aab1c11eb005acfec23eef191c9c",
+  "training_scope": "official Train only",
+  "manifest_sha256": "bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc",
+  "splits": {
+    "validation": {
+      "n": 120,
+      "correct": 105,
+      "accuracy": 87.5,
+      "mean_tool_calls": 4.266666666666667,
+      "tool_calls_max": 8,
+      "prediction_seconds": 434.6136357529999,
+      "scoring_seconds": 3.326400127999932,
+      "final_public_example_match_count": 116,
+      "final_execution_success_all_three_count": 120,
+      "score_sha256": "170c66374bdaffb79045ee9ad685573e0c3520f0b6b78f58b74caec25b70ab28",
+      "predictions_sha256": "25b622b435168d5e472c8d0ebb3bfb0a22c4a8d266e59a5780269abc10e43180",
+      "split": "validation",
+      "rss_mib": 4680.80078125,
+      "cpu_seconds_lower_bound": 1434.56,
+      "source_snapshot_sha256": "e128f3001632702360fbde8c8b341dcad02126ef3795a63c46c8bb24f3df7738",
+      "run_config_sha256": "6ab7e3c43278c38e9c52bdc8e9be41a6f3fa30961c44f70782e5feaeddffa87e",
+      "model": {
+        "actual_parameters": 606142464,
+        "adapter_sha256": "3a5f0799422f63b0d5f643b7c74e4ed4d04fa89c64388cc041fe50c2ae06035c",
+        "base_sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+        "device": "cpu",
+        "repo": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+        "torch_version": "2.7.1+cpu"
+      },
+      "generations": 48,
+      "max_generations": 2,
+      "max_new_tokens": 116,
+      "generation_log_sha256": "cabfa0984cdb99ab356dfa5d646cb6b094a0eaa19d46a6e03d39e58a339c4e80"
+    },
+    "test": {
+      "n": 240,
+      "correct": 197,
+      "accuracy": 82.08333333333333,
+      "mean_tool_calls": 4.145833333333333,
+      "tool_calls_max": 8,
+      "prediction_seconds": 899.259366278,
+      "scoring_seconds": 6.387822357999994,
+      "final_public_example_match_count": 222,
+      "final_execution_success_all_three_count": 239,
+      "score_sha256": "1341d435cc50db8a7e53fff46efcbfe68d696211b9959e9b36f072b671f3b7c5",
+      "predictions_sha256": "d2da7912158972ed60c385cd01734baf947568ac7957c5bef199043b845b2486",
+      "split": "test",
+      "rss_mib": 4644.83984375,
+      "cpu_seconds_lower_bound": 3064.13,
+      "source_snapshot_sha256": "e128f3001632702360fbde8c8b341dcad02126ef3795a63c46c8bb24f3df7738",
+      "run_config_sha256": "66cba3f48ba5c2fba30cec32288d12e6d33a111e359e43652fd7142f040acef6",
+      "model": {
+        "actual_parameters": 606142464,
+        "adapter_sha256": "3a5f0799422f63b0d5f643b7c74e4ed4d04fa89c64388cc041fe50c2ae06035c",
+        "base_sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+        "device": "cpu",
+        "repo": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+        "torch_version": "2.7.1+cpu"
+      },
+      "generations": 101,
+      "max_generations": 2,
+      "max_new_tokens": 136,
+      "generation_log_sha256": "2c4d2c18bef9d7228edc896b1962b246c89fa38db05728024a801826814369c3"
+    }
+  }
+}

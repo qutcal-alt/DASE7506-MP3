@@ -1,0 +1,13 @@
+{
+  "best_epoch_by_inner_holdout_nll": 1,
+  "best_holdout_nll": 0.2816132742789035,
+  "selected_epoch": 1,
+  "checkpoint_selection": "Minimum inner-holdout target-token NLL",
+  "base_holdout_nll": 2.039112244585627,
+  "training_seconds": 585.2664052999999,
+  "cuda_peak_allocated_bytes": 7856736768,
+  "optimizer_updates": 378,
+  "base_parameters_frozen": true,
+  "only_lora_AB_trained": true,
+  "note": "NLL improvement is not execution accuracy; requires controlled generation and official evaluation."
+}

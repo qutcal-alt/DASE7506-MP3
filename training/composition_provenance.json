@@ -1,0 +1,33 @@
+{
+  "method": "Equal delta-W average via concatenated A and half-scaled B; no base merge",
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "selection": "Fixed equal weights before new Validation/Test evaluation",
+  "training_scope": "Both source adapters trained on the official 480 Train tasks only",
+  "source_adapters": [
+    {
+      "path": "models\\lora_full_v1\\epoch_3",
+      "adapter_sha256": "c62314ee25e052899059e51ecd1095a00c77668a3d39c4149928d6cf7d7ea962",
+      "config_sha256": "65dc6c8b16758995ef8b46b217a4a4d899a176ead8fbe72efe5ab33d211635e2",
+      "training_config_sha256": "c3011dd122259b95bea71da9bb5faa49f115eb1d01814ce2dbb1f49e155d9c47",
+      "training_summary_sha256": "be2968cfca2afc4b3539ad309aa0ea9ab365904fe14f0b2a311b7839edfa86b7"
+    },
+    {
+      "path": "models\\lora_multiview_full_v2_repeat\\epoch_1",
+      "adapter_sha256": "3302d7aa7bd77c77b2246aab567a5cd5f030115a128661b47cfd9abf88c380e5",
+      "config_sha256": "f0d41d604d4f7d169c0d4161a9c270feb75ed2340cbae934f8723f2261a5ddad",
+      "training_config_sha256": "ad1671b4a855c3286a39a2b23fdd285af87c3e6fe378d75bac94de08601640e0",
+      "training_summary_sha256": "a98af520e5b0fb61192f197343c5295614d4e5541f72e2870061e63594acd23a"
+    }
+  ],
+  "rank": 16,
+  "lora_parameters": 10092544,
+  "actual_parameters": 606142464,
+  "matrix_pairs_checked": 196,
+  "max_absolute_linear_operator_error": 1.4901161193847656e-08,
+  "adapter_bytes": 40422168,
+  "adapter_sha256": "3a5f0799422f63b0d5f643b7c74e4ed4d04fa89c64388cc041fe50c2ae06035c",
+  "script_sha256": "b2fd595ec6d5e39f3552b93c99eb660468b09edd23251a589e694a52aa93d72f"
+}

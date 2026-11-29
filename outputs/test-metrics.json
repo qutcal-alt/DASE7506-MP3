@@ -1,0 +1,63 @@
+{
+  "n": 240,
+  "correct": 197,
+  "accuracy": 82.08333333333333,
+  "mean_tool_calls": 4.145833333333333,
+  "scoring_seconds": 6.387822357999994,
+  "prediction_seconds": 899.259366278,
+  "total_cli_wall_seconds": 906.538324171,
+  "final_public_execution_success_count": 239,
+  "final_public_example_match_count": 222,
+  "final_execution_success_all_three_count": 239,
+  "tool_calls_max": 8,
+  "prediction_resources": {
+    "command": [
+      "/home/researcher/mp3_sql_repro_20261114/.venv-linux-model/bin/python",
+      "-m",
+      "mp3_sql.predict",
+      "--split",
+      "test",
+      "--method",
+      "/home/researcher/mp3_sql_repro_20261114/experiments/methods/controller_v33_frozen/submission.py",
+      "--workers",
+      "1",
+      "--output",
+      "/home/researcher/mp3_sql_repro_20261114/experiments/test_hybrid_equal_count_relation_v33_cpu/predictions.json",
+      "--checkpoint",
+      "/home/researcher/mp3_sql_repro_20261114/experiments/configs/hybrid_equal_count_relation_v33.json"
+    ],
+    "returncode": 0,
+    "wall_seconds": 900.0732520790001,
+    "sampled_tree_peak_rss_bytes": 4870467584,
+    "sampled_tree_peak_vms_bytes": 6243004416,
+    "sampled_tree_cpu_seconds_lower_bound": 3064.13,
+    "observed_processes": 396,
+    "sampling_interval_seconds": 0.02,
+    "measurement_note": "20ms process-tree samples may miss short-lived SQL workers; not a Linux resource-limit certification."
+  },
+  "scoring_resources": {
+    "command": [
+      "/home/researcher/mp3_sql_repro_20261114/.venv-linux-model/bin/python",
+      "-m",
+      "mp3_sql.score",
+      "--split",
+      "test",
+      "--predictions",
+      "/home/researcher/mp3_sql_repro_20261114/experiments/test_hybrid_equal_count_relation_v33_cpu/predictions.json",
+      "--workers",
+      "4",
+      "--output",
+      "/home/researcher/mp3_sql_repro_20261114/experiments/test_hybrid_equal_count_relation_v33_cpu/score.json"
+    ],
+    "returncode": 0,
+    "wall_seconds": 6.4650720919999,
+    "sampled_tree_peak_rss_bytes": 120377344,
+    "sampled_tree_peak_vms_bytes": 839385088,
+    "sampled_tree_cpu_seconds_lower_bound": 6.56,
+    "observed_processes": 890,
+    "sampling_interval_seconds": 0.02,
+    "measurement_note": "20ms process-tree samples may miss short-lived SQL workers; not a Linux resource-limit certification."
+  },
+  "predictions_sha256": "d2da7912158972ed60c385cd01734baf947568ac7957c5bef199043b845b2486",
+  "score_sha256": "1341d435cc50db8a7e53fff46efcbfe68d696211b9959e9b36f072b671f3b7c5"
+}
